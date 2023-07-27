@@ -21,6 +21,13 @@ export WDIR=yes; qsub dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
 ```
 parm/evs_config/wafs/config.evs.stats.wafs.atmos.standalone
 ```
+```
+        if [[ $WDIR = 'yes' ]] ; then
+            export VAR_NAME="TMP, WIND, WIND80, WDIR" # For plotting only                                                                                                                     
+        else
+            export VAR_NAME="TMP, WIND, WIND80" # For plotting only                                                                                                                           
+        fi
+```
 
 ### Formulas: 
 ```
