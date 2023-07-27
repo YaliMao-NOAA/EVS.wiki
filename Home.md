@@ -1,30 +1,30 @@
 Welcome to the EVS WAFS wiki!
 
 ## Basic scripts:
-**Stat:**
+### Stat:
 ```
 dev/drivers/scripts/wafs/stats/jevs_wafs_atmos_stats.sh
 jobs/wafs/stats/JEVS_WAFS_ATMOS_STATS
 scripts/wafs/stats/exevs_wafs_atmos_stats.sh
 ```
-**Plot:**
+### Plot:
 ```
 dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
 jobs/wafs/plots/JEVS_WAFS_ATMOS_PLOTS
 scripts/wafs/plots/exevs_wafs_atmos_plots.sh
 ```
-Formulas: 
+**To turn on WDIR plotting:** <br>
 ```
-ush/wafs/evs_wafs_atmos_plot_util.py
+export WDIR=yes; qsub dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
 ```
-
-## To turn on WDIR plotting:
+> It control how to assign a value to 'VAR_NAME' in the parm file:
 ```
 parm/evs_config/wafs/config.evs.stats.wafs.atmos.standalone
 ```
-Modify VAR_NAME:
+
+### Formulas: 
 ```
-export VAR_NAME="TMP, WIND, WIND80, WDIR"
+ush/wafs/evs_wafs_atmos_plot_util.py
 ```
 
 ## To change the pressure levels of observation data:
