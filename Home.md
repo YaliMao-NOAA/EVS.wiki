@@ -16,8 +16,9 @@ scripts/wafs/plots/exevs_wafs_atmos_plots.sh
 **To turn on WDIR plotting:** <br>
 ```
 export WDIR=yes; qsub dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
+```
+```
 export WDIR=yes; export DAYS_LIST=400; export COMIN=/lfs/h2/emc/vpppg/noscrub/yali.mao/stats_from_vsdb; qsub dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
-
 ```
 > It control how to assign a value to 'VAR_NAME' in the parm file:
 ```
