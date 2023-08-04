@@ -13,14 +13,17 @@ dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
 jobs/wafs/plots/JEVS_WAFS_ATMOS_PLOTS
 scripts/wafs/plots/exevs_wafs_atmos_plots.sh
 ```
-**To turn on WDIR plotting:** <br>
+### Formulas: 
+```
+ush/wafs/evs_wafs_atmos_plot_util.py
+```
+
+
+## To turn on WDIR plotting:
 ```
 export WDIR=yes; qsub dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
 ```
-```
-export WDIR=yes; export DAYS_LIST=400; export COMIN=/lfs/h2/emc/vpppg/noscrub/yali.mao/stats_from_vsdb; qsub dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
-```
-> It control how to assign a value to 'VAR_NAME' in the parm file:
+> WDIR control how to assign a value to 'VAR_NAME' in the parm file:
 ```
 parm/evs_config/wafs/config.evs.stats.wafs.atmos.standalone
 ```
@@ -31,10 +34,10 @@ parm/evs_config/wafs/config.evs.stats.wafs.atmos.standalone
             export VAR_NAME="TMP, WIND, WIND80" # For plotting only                                                                                                                           
         fi
 ```
-
-### Formulas: 
+## Plot over more than 90 days of data
+Specify **DAYS_LIST** and **COMIN**
 ```
-ush/wafs/evs_wafs_atmos_plot_util.py
+export WDIR=yes; export DAYS_LIST=400; export COMIN=/lfs/h2/emc/vpppg/noscrub/yali.mao/stats_from_vsdb; qsub dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
 ```
 
 ## To change the pressure levels of observation data:
