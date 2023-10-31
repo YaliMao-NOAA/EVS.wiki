@@ -3,15 +3,15 @@ Welcome to the EVS WAFS wiki!
 ## Basic scripts:
 ### Stat:
 ```
-dev/drivers/scripts/wafs/stats/jevs_wafs_atmos_stats.sh
-jobs/wafs/stats/JEVS_WAFS_ATMOS_STATS
-scripts/wafs/stats/exevs_wafs_atmos_stats.sh
+dev/drivers/scripts/stats/wafs/jevs_wafs_atmos_stats.sh
+jobs/JEVS_WAFS_ATMOS_STATS
+scripts/stats/wafs/exevs_wafs_atmos_stats.sh
 ```
 ### Plot:
 ```
-dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
-jobs/wafs/plots/JEVS_WAFS_ATMOS_PLOTS
-scripts/wafs/plots/exevs_wafs_atmos_plots.sh
+dev/drivers/scripts/plots/wafs/jevs_wafs_atmos_plots.sh
+jobs/JEVS_WAFS_ATMOS_PLOTS
+scripts/plots/wafs/exevs_wafs_atmos_plots.sh
 ```
 ### Formulas: 
 ```
@@ -21,7 +21,7 @@ ush/wafs/evs_wafs_atmos_plot_util.py
 
 ## To turn on WDIR plotting:
 ```
-export WDIR=yes; qsub dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
+export WDIR=yes; qsub dev/drivers/scripts/plots/wafs/jevs_wafs_atmos_plots.sh
 ```
 > WDIR control how to assign a value to 'VAR_NAME' in the parm file:
 ```
@@ -37,13 +37,13 @@ parm/evs_config/wafs/config.evs.stats.wafs.atmos.standalone
 ## Plot over more than 90 days of data
 Specify **DAYS_LIST** and **COMIN**
 ```
-export WDIR=yes; export DAYS_LIST=400; export COMIN=/lfs/h2/emc/vpppg/noscrub/yali.mao/stats_from_vsdb; qsub dev/drivers/scripts/wafs/plots/jevs_wafs_atmos_plots.sh
+export WDIR=yes; export DAYS_LIST=400; export COMIN=/lfs/h2/emc/vpppg/noscrub/yali.mao/stats_from_vsdb; qsub dev/drivers/scripts/plots/wafs/jevs_wafs_atmos_plots.sh
 ```
 
 ## To change the pressure levels of observation data:
 **Stat:**
 ```
-parm/evs_config/wafs/config.evs.stats.wafs.atmos.standalone
+parm/evs_config/wafs/config.evs.wafs.standalone
 ```
 Modify VAR1_LEVELS_OBS:
 ```
