@@ -1,4 +1,5 @@
 Welcome to the EVS WAFS wiki!
+The plotting web site is: https://www.emc.ncep.noaa.gov/users/verification/aviation/wafs/prod/
 
 ## Basic scripts:
 ### Stat:
