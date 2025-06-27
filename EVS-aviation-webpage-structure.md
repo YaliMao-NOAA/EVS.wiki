@@ -1,6 +1,6 @@
-.
-├── index.html
-└── wafs
+    .
+    ├── index.html
+    └── wafs
     ├── prod
     │   ├── grid2grid
     │   │   ├── html
