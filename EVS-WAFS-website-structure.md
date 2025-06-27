@@ -1,3 +1,4 @@
+    The website location on RZDM is /home/people/emc/www/htdocs/users/verification/aviation/wafs:
     .
     ├── index.html
     └── wafs
